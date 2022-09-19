@@ -5,7 +5,7 @@
 **halladhinney**  pot holes  = gunthalu   
 **adhu yellidhey** where is it  = adhi yekkada undhi  
 **adhu ellidhey** it is here  = adhi ekkada undhi  
-**adhu allidhey**  it is there =adhi akkada undhi
+**adhu allidhey**  it is there =adhi akkada undhi  
 **hogona**  lets go = 
 
 

@@ -1,7 +1,10 @@
 ### So now you are learning kannada.
 **ha maga ... naanu kannada matadithini**  
 **yaaru hogalla**  no one is going  
-**halladhinney**  pot holes
+**halladhinney**  pot holes  
+**adhu yellidhey** where is it  
+**adhu ellidhey** it is here  
+**adhu allidhey**  it is there
 
 
 

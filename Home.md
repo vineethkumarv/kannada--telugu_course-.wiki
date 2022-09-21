@@ -8,7 +8,9 @@
 **adhu allidhey**  it is there =adhi akkada undhi  
 **hogona**  lets go = podham padha  
 **naale sigona** lets meet tommorow = repu kaluddham  
-**ondhu haadu heydu** sing a song = oka paata paadu
+**ondhu haadu heydu** sing a song = oka paata paadu  
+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
+
 
 
 

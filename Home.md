@@ -1,5 +1,5 @@
 ### So now you are learning kannada and telugu.  
-**ha maga ...  |naanu kannada matadithini**   | avunu...nenu kannada matladathunnanu   
+|**ha maga ...  |naanu kannada matadithini**   | avunu...nenu kannada matladathunnanu   
 |**nan hesaru vineeth**| my name is vineeth  | na peru vineeth  
 **yaaru hogalla** | no one is going  | yevvaru vellaledhu  
 **halladhinney**  |pot holes  | gunthalu   

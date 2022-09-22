@@ -1,4 +1,4 @@
-### So now you are learning kannada and telugu. 
+ # So now you are learning kannada and telugu. 
 | Kannada | English | Telugu |  
 |-------|------|--------|
 |ha maga ... naanu kannada matadithini | yes, Im learning kannada | avunu...nenu kannada matladathunnanu |   
@@ -10,7 +10,11 @@
 |adhu allidhey|  it is there|adhi akkada undhi  
 |hogona|lets go| podham padha  
 |naale sigona| lets meet tommorow | repu kaluddham  
-|ondhu haadu heydu| sing a song | oka paata paadu
+|ondhu haadu heydu| sing a song | oka paata paadu  
+barthilla| not coming |raavatledhu
+baratha |do you know|thelusa
+aagthilla |not happening |avvatledhu
+ 
 
 
 

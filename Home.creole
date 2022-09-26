@@ -11,9 +11,9 @@
 |hogona|lets go| podham padha  
 |naale sigona| lets meet tommorow | repu kaluddham  
 |ondhu haadu heydu| sing a song | oka paata paadu  
-barthilla| not coming |raavatledhu
-baratha |do you know|thelusa
-aagthilla |not happening |avvatledhu
+|barthilla| not coming |raavatledhu     
+|baratha |do you know|thelusa    
+|aagthilla |not happening |avvatledhu
  
 
 

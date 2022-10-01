@@ -3,7 +3,8 @@
 |_-------_|------|--------|
 |_ha maga ... naanu kannada matadithini_ | yes, Im learning kannada | avunu...nenu kannada matladathunnanu |   
 |nan hesaru vineeth | my name is vineeth  | na peru vineeth  
-|yaaru hogalla|  no one is going  | yevvaru vellaledhu  
+|yaaru hogalla|  no one is going  | yevvaru vellaledhu 
+|hogi barthini| i will go and come| velli vastha 
 |halladhinney| pot holes  | gunthalu   
 |adhu yellidhey| where is it| adhi yekkada undhi  
 |adhu ellidhey| it is here  | adhi ekkada undhi  

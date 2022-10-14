@@ -1,5 +1,5 @@
  # So now you are learning kannada and telugu. 
-| Kannada | English | Telugu |  
+| **Kannada** | **English** | **Telugu** |  
 |-------|------|--------|
 |_ha maga ... naanu kannada matadithini_ | yes, Im learning kannada | avunu...nenu kannada matladathunnanu |   
 |nan hesaru vineeth | my name is vineeth  | na peru vineeth  

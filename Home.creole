@@ -35,7 +35,9 @@
 |meyley| up|paina  
 |kelagey|down|kindha  
 |ninne |yesterday|ninna  
-|naaley|tommorrow | repu  
+|naaley|tommorrow | repu    
+|haaki |put |veyyandi  
+
   
 
  

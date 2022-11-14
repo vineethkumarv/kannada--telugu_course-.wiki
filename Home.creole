@@ -38,7 +38,11 @@
 |naaley|tommorrow | repu    
 |haaki |put |veyyandi    
 |nan katkothini annu | tell me ,will you marry me? | nannu pelli chesukuntanani cheppu  
-|bidu |leave | vadileyi 
+|bidu |leave | vadileyi   
+|yaaku | why |yenduku  
+|yaenu |what |yenti  
+|evathu | today |eroju  
+
 
   
 

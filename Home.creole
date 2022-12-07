@@ -44,7 +44,6 @@
 |evathu | today |eroju  
   
   
-No. APB protocol is designed in such a way that one master can communicate with only one slave at a time. For an instance we can assume two slaves in which one is selected for write operation and the other to read data from it. If both the slaves are ready(PREADY=1) at the same time it still comes down to a point that only one of the operations to be done as the master has only PWDATA signal which is of 32 bit.
 
 
 

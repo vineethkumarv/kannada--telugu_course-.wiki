@@ -41,7 +41,14 @@
 |bidu |leave | vadileyi   
 |yaaku | why |yenduku  
 |yaenu |what |yenti  
-|evathu | today |eroju  
+|evathu | today |eroju    
+|karee | call |pilachadam  
+|kiroo | shout | aaravadam  
+|nin goskara | for your sake |nee kosam  
+|daaney |isn't it |kadhaa  
+|hasiru |greenary |pacchadanam  
+|usuru |breath | oopiri  
+
   
   
 
